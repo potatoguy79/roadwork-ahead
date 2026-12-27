@@ -17,6 +17,7 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 - Fire engines, patrol cars and ambulances roll out of their stations. Cars pull over and people stop to watch
 - You can see break-ins happen, and sometimes what starts a fire
 - Autosave every 15 seconds and right after you build, and a warning before a new city replaces your old one
+- Drag any road, highway or track across the water and you see the bridge as you draw it
 - Pylon lines tell you what they connect while you drag
 - 18 new things to unlock as your city grows: food trucks, pool, balloon field, drive-in, county fair, zoo, university, airport, sky tower, launch pad, fire helicopter, marina and more. Everything that was already there stays open from the start
 - New name: Roadwork Ahead (it was Fourth & Main)
