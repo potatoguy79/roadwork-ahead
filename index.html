@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
-<title>Fourth &amp; Main</title>
+<title>Roadwork Ahead</title>
 <meta name="claude:search" content="A 3D city-building game in the browser. The player lays streets and bridges, zones homes, shops, offices and industry, and runs power, water, police, fire, hospitals and schools on hilly land beside a bay. Every car is a commuter with a home and a job, and can be ridden along with. Low-poly look with detailed facades. City builder, traffic simulator, in the vein of classic city sims.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@500;700;800&display=swap">
 <style>
@@ -23,12 +23,11 @@ button,select,input{font:inherit;color:inherit}button{cursor:pointer;border:0;ba
 
 <style>
 #title{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:18px;padding:clamp(20px,5vw,64px);background:linear-gradient(0deg,rgba(22,24,25,.72),rgba(22,24,25,0) 62%)}
-.blades{position:relative;height:132px;width:min(430px,88vw)}
-.blade{position:absolute;background:var(--sign);color:#fff;border:3px solid #fff;border-radius:7px;font-weight:800;white-space:nowrap;line-height:1;padding:.3em .55em .2em;box-shadow:0 3px 0 #08452b}
-.blade small{font-size:.42em;font-weight:700;vertical-align:.95em;margin-left:.2em}
-.blade.a{left:0;top:0;font-size:50px}.blade.b{left:64px;top:70px;font-size:42px}
+.sign{--s:clamp(120px,min(29vh,46vw),226px);margin:0 0 4px;width:calc(var(--s)*1.4142);height:calc(var(--s)*1.4142);display:grid;place-items:center;position:relative;font-weight:800;color:#17191a;text-align:center;line-height:.93;font-size:calc(var(--s)*.196)}
+.sign::before{content:"";position:absolute;width:var(--s);height:var(--s);transform:rotate(45deg);background:#f27a1a;border-radius:calc(var(--s)*.07);box-shadow:inset 0 0 0 calc(var(--s)*.022) #f27a1a,inset 0 0 0 calc(var(--s)*.044) #17191a,4px 4px 0 #9a4708}
+.sign span{position:relative;display:block;padding-bottom:.1em}
 .go{display:flex;flex-wrap:wrap;gap:10px}
-.go button{background:var(--ink);color:#1b1d1e;font-weight:800;font-size:18px;padding:14px 20px 11px;border-radius:5px;min-height:48px}.go button:first-child{background:var(--paint)}.go button:hover{background:#fff}
+.go button{background:var(--ink);color:#1b1d1e;font-weight:800;font-size:18px;padding:14px 20px 11px;border-radius:5px;min-height:48px}.go button:hover{background:#fff}
 #title p{margin:0;max-width:46ch;font-size:17px;text-shadow:0 1px 3px rgba(0,0,0,.6)}#title .by{font-size:14px;color:#d9dad5}
 #others{position:absolute;right:clamp(16px,3vw,40px);bottom:clamp(16px,3vw,40px);display:flex;flex-direction:column;align-items:flex-end;gap:10px}#bMore{background:var(--tar);border-radius:5px;font-weight:700;padding:12px 16px 9px;min-height:44px}#bMore:hover{background:var(--tar2)}
 #more{background:var(--tar);border-radius:7px;padding:15px 16px 14px;width:min(290px,84vw)}#more b{display:block;font-size:18px;margin-bottom:10px}#more a{display:flex;gap:12px;align-items:center;color:var(--ink);text-decoration:none;background:var(--tar2);border-radius:6px;padding:9px}#more a:hover{background:var(--line)}#more img{border-radius:11px}#more strong{display:block;font-size:17px}#more span{font-size:14px;color:var(--dim)}#more strong{color:var(--ink)}
@@ -36,7 +35,7 @@ button,select,input{font:inherit;color:inherit}button{cursor:pointer;border:0;ba
 #loading{position:fixed;inset:0;display:grid;place-items:center;text-align:center;padding:30px;background:#8f9a9c;color:#fff;font-size:19px;font-weight:700}
 </style>
 <div id="title">
-  <h1 class="blades" style="margin:0" aria-label="Fourth and Main"><span class="blade a">Fourth<small>ST</small></span><span class="blade b">Main<small>ST</small></span></h1>
+  <h1 class="sign" aria-label="Roadwork Ahead"><span>ROAD<br>WORK<br>AHEAD</span></h1>
   <p>Lay the streets, wire up the lots, and see whether anybody makes it to work.</p>
   <div class="go"><button id="gLoad" hidden></button><button id="gTown">Start with a small town</button><button id="gEmpty">Start on empty land</button><button id="gCode">Use a code</button></div>
   <div id="codeAsk" hidden><form id="fCode2"><input id="inCode2" aria-label="Save code" placeholder="Save or visit code" maxlength="9" autocomplete="off" autocapitalize="characters" spellcheck="false"><button>Go</button></form><p id="cloudMsg2" role="status"></p></div>
@@ -1062,7 +1061,7 @@ function aimSun(tx, ty, tz, dist) { const e = clamp(dist * .85, 90, 1100), tex =
  * ------------------------------------------------------------------ */
 const S = {
   road: new Uint8Array(N * N), zone: new Uint8Array(N * N), ctrl: new Uint8Array(N * N), bat: new Uint16Array(N * N), kind: new Uint8Array(N * N), one: new Uint8Array(N * N), deco: new Uint8Array(N * N), rail: new Uint8Array(N * N), votes: 1, retro: 0, pol: null, lines: [], loans: [],
-  money: 70000, day: 1, hour: 7, tax: 9, name: 'Fourth & Main', best: 0, debt: 0, income: 0, spend: 0, seenHelp: 0,
+  money: 70000, day: 1, hour: 7, tax: 9, name: 'Bayside', best: 0, debt: 0, income: 0, spend: 0, seenHelp: 0,
 };
 const B = new Map(), freeIds = []; let nextId = 1;
 const dirty = { roads: true, trees: true, lots: true, net: true, chunks: new Set() };
@@ -2043,7 +2042,7 @@ function sheet() {
 function play() { menuOn = false; document.body.classList.remove('menu'); $('title').hidden = true; $('name').value = S.name; setSpeed(1); goals(); paint(); audio(); if (AC && AC.state === 'suspended') AC.resume(); hudNow(); }
 const hudNow = () => { tHud = 1; hud(0); };
 function start(kind) {
-  if (kind === 'load') { load(readSave()); play(); return; } wipe(); S.name = 'Fourth & Main'; if (kind === 'town' ) { town(false); S.money = 60000; Object.assign(cam, { tx: cx(54), tz: cx(48), td: 230, tyaw: -.6, tp: .62 }); } else { highway(56); place('yard', 50, 49, 0, { built: true, age: 9 }); settle(); Object.assign(cam, { tx: cx(52), tz: cx(48), td: 330, tyaw: -.5, tp: .66 }); } S.best = 0; for (const [p] of MILE) if (stats.pop >= p) S.best = p; play();
+  if (kind === 'load') { load(readSave()); play(); return; } wipe(); S.name = 'Bayside'; if (kind === 'town' ) { town(false); S.money = 60000; Object.assign(cam, { tx: cx(54), tz: cx(48), td: 230, tyaw: -.6, tp: .62 }); } else { highway(56); place('yard', 50, 49, 0, { built: true, age: 9 }); settle(); Object.assign(cam, { tx: cx(52), tz: cx(48), td: 330, tyaw: -.5, tp: .66 }); } S.best = 0; for (const [p] of MILE) if (stats.pop >= p) S.best = p; play();
 }
 
 function wireUp() {

@@ -1,8 +1,8 @@
-# Fourth & Main
+# Roadwork Ahead
 
 A city-building game that runs in your browser. Made by Andres Campos.
 
-**Play it:** https://potatoguy79.github.io/fourth-and-main/
+**Play it:** https://potatoguy79.github.io/roadwork-ahead/
 
 Lay streets, zone homes and shops, hook up power and water, and keep the fires out. Every commuter has a home and a job, and you can click anyone to see where they're going.
 
@@ -13,6 +13,7 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 
 ## What's new
 **12/27/26**
+- New name: Roadwork Ahead (it was Fourth & Main)
 - Train track, stations and level crossings
 - Ferries between docks, so people can live across the bay without a bridge
 - Fog that rolls in off the water, and earthquakes
