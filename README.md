@@ -11,6 +11,14 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 - WASD moves, Q and E turn, T and G tilt, + and - zoom
 - R turns a building, X demolishes, space pauses, Cmd/Ctrl Z undoes
 
+## What's new
+**12/27/26**
+- Train track, stations and level crossings
+- Ferries between docks, so people can live across the bay without a bridge
+- Fog that rolls in off the water, and earthquakes
+- Elections: make a promise, hold a rally, and try to keep the job
+- Visit codes, so friends can look around your city
+
 ## Credits
 - 3D: [three.js](https://threejs.org) (MIT)
 - Typeface: Overpass (SIL Open Font License)
