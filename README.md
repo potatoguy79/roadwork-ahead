@@ -13,6 +13,7 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 
 ## What's new
 **12/27/26**
+- 18 new things to unlock as your city grows: food trucks, pool, balloon field, drive-in, county fair, zoo, university, airport, sky tower, launch pad, fire helicopter, marina and more. Everything that was already there stays open from the start
 - New name: Roadwork Ahead (it was Fourth & Main)
 - Train track, stations and level crossings
 - Ferries between docks, so people can live across the bay without a bridge
