@@ -13,6 +13,11 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 
 ## What's new
 **12/27/26**
+- The city lights up after dark: warm street lamps, bridge lights, the fair, the pool, runway lights, a sweeping lighthouse
+- Fire engines, patrol cars and ambulances roll out of their stations. Cars pull over and people stop to watch
+- You can see break-ins happen, and sometimes what starts a fire
+- Autosave every 15 seconds and right after you build, and a warning before a new city replaces your old one
+- Pylon lines tell you what they connect while you drag
 - 18 new things to unlock as your city grows: food trucks, pool, balloon field, drive-in, county fair, zoo, university, airport, sky tower, launch pad, fire helicopter, marina and more. Everything that was already there stays open from the start
 - New name: Roadwork Ahead (it was Fourth & Main)
 - Train track, stations and level crossings
