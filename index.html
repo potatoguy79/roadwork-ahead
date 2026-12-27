@@ -123,6 +123,12 @@ button,select,input{font:inherit;color:inherit}button{cursor:pointer;border:0;ba
 <div id="guest" class="hud"><span id="guestT"></span><button id="guestX">Go home</button></div>
 <div id="ask" role="dialog" aria-modal="true" aria-labelledby="askT" hidden><div><h2 id="askT"></h2><p id="askP"></p><div id="askB"></div></div></div>
 <div id="loading">Surveying the land</div>
+<script>
+/* if the game can't start, say so instead of loading forever */
+{ const fail = () => { const l = document.getElementById('loading'); if (l && !l.hidden) l.textContent = 'This browser could not start the 3D view. Try a current version of Safari, Chrome or Firefox, or check the connection and reload.'; };
+  let gl = null; try { gl = document.createElement('canvas').getContext('webgl2'); } catch (e) { } if (!gl) fail(); else { const x = gl.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); }
+  addEventListener('error', e => { if (!e.target || e.target === window || e.target.tagName === 'SCRIPT') fail(); }, true); addEventListener('unhandledrejection', fail); }
+</script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js"}}</script>
 <script type="module">
 import * as THREE from 'three';

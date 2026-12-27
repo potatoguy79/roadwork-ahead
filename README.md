@@ -18,6 +18,7 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 - Fog that rolls in off the water, and earthquakes
 - Elections: make a promise, hold a rally, and try to keep the job
 - Visit codes, so friends can look around your city
+- Browsers that can't show 3D now say so instead of loading forever
 
 ## Credits
 - 3D: [three.js](https://threejs.org) (MIT)
