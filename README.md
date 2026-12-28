@@ -13,6 +13,12 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 
 ## What's new
 **12/27/26**
+- A very unreliable morning newspaper
+- People ask for things, and pay you back when you build them
+- Districts with their own names and rules
+- Photo mode
+- Parades, street fairs and police chases
+- A subway
 - Rain, thunderstorms with lightning, and snow with plows that clear the streets, plus a forecast
 - Money makers earn far more, and spare power is sold to the county
 - The recycling plant clears smog for 13 lots around it, earns money and sends trucks out
