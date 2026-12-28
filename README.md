@@ -13,6 +13,12 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 
 ## What's new
 **12/27/26**
+- 20 days to get ready instead of 10
+- Watch neighbors and allies build their bases one piece at a time
+- More soldiers: recruiting office, academy, hiring, prisoners who switch sides
+- More money: farm, factory, gift shop, scrapyard, trading post, war bonds, jobs from command
+- Cheaper walls, new gates with doors that open, fences that join protected roads
+- Loudspeakers you can see and hear, but only from the front
 - Protected roads go over wide roads, wall in corners and dead ends, and build as far as they can
 - War mode vehicles live in garages: jeeps, carriers, tanks, rocket trucks, a helicopter, an ambulance and a repair truck
 - 17 more base buildings and two new walls
@@ -21,7 +27,7 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 - A map in the corner, supply drops, dogs, a potato cannon and a very large tank named Brenda
 - Enemy generals talk to you on the radio
 - Easy, normal and hard
-- War mode: 100 soldiers, ten days to build a base, then the neighbors attack
+- War mode: 100 soldiers, twenty days to build a base, then the neighbors attack
 - Five challenges, each with its own save
 - Empty homes fill up again when people are happy
 - Subway and train riders count in the commute
@@ -61,5 +67,6 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 ## Credits
 - 3D: [three.js](https://threejs.org) (MIT)
 - Typeface: Overpass (SIL Open Font License)
+- Loudspeaker march: Yankee Doodle (traditional), played on sampled instruments from [FluidR3 GM](https://github.com/gleitz/midi-js-soundfonts) (CC BY 3.0)
 - City, traffic and nature recordings: from the [Moodist](https://github.com/remvze/moodist) collection (Pixabay Content License and CC0)
 - Clicks: [Kenney](https://kenney.nl) (CC0)
