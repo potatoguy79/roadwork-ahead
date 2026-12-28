@@ -13,6 +13,11 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 
 ## What's new
 **12/27/26**
+- Runs smoother on weak devices like the Rabbit R1, with fewer freezes
+- Music plays in challenges and changes at night in Safari too, and starts by itself where the browser allows it
+- Settings button in the game
+- Moving the map no longer selects buildings, and tapping a popup never builds behind it
+- Show frame rate in Settings
 - People only ask for police or a school when there really isn't one around
 - Advice checks what each station covers before calling it spare, and points out who is out of reach
 - See who a station would reach before you build it
