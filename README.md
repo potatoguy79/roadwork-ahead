@@ -13,6 +13,10 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 
 ## What's new
 **12/27/26**
+- Protected roads go over wide roads, wall in corners and dead ends, and build as far as they can
+- War mode vehicles live in garages: jeeps, carriers, tanks, rocket trucks, a helicopter, an ambulance and a repair truck
+- 17 more base buildings and two new walls
+- Taxi stand, ice cream parlor, mini golf, go-karts, ice rink and aquarium
 - War mode orders: send soldiers to a spot, call them back, red alert
 - A map in the corner, supply drops, dogs, a potato cannon and a very large tank named Brenda
 - Enemy generals talk to you on the radio
