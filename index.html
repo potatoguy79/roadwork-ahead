@@ -40,7 +40,7 @@ button,select,input{font:inherit;color:inherit}button{cursor:pointer;border:0;ba
 .sr{display:grid;grid-template-columns:1fr minmax(120px,220px) 54px;align-items:center;gap:12px;min-height:46px;border-bottom:1px solid var(--line);font-weight:700}.sr input[type=range]{width:100%;height:30px;accent-color:var(--paint)}.sr output{text-align:right;font-variant-numeric:tabular-nums;color:var(--dim)}.sr small{display:block;font-weight:500;font-size:13.5px;color:var(--dim);line-height:1.25;padding-bottom:5px}.sr.ck{grid-template-columns:1fr 46px;cursor:pointer}
 .sr input[type=checkbox]{appearance:none;-webkit-appearance:none;width:46px;height:26px;margin:0;border-radius:5px;background:var(--line);position:relative;cursor:pointer}.sr input[type=checkbox]::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:3px;background:var(--dim)}.sr input:checked{background:var(--paint)}.sr input:checked::after{left:23px;background:#17191a}
 .sr.g{grid-template-columns:1fr auto}#s_gfx{display:flex;gap:4px}#s_gfx button{background:var(--tar2);border-radius:4px;padding:9px 13px 6px;font-weight:800;min-height:38px}#s_gfx button[aria-pressed=true]{background:var(--paint);color:#17191a}
-#setBox .cr{font-size:14.5px;color:var(--dim);margin:6px 0}#setBox a{color:var(--paint)}#lic{white-space:pre-wrap;overflow-wrap:anywhere;font:500 12.5px/1.45 ui-monospace,Menlo,Consolas,monospace;color:#c9cbc6;background:#171a1b;border-radius:5px;padding:13px 14px;margin:10px 0 0;-webkit-user-select:text;user-select:text}
+#setBox .cr{font-size:14.5px;color:var(--dim);margin:6px 0}#setBox a{color:var(--paint)}.lb{background:var(--tar2);border-radius:4px;font-weight:700;font-size:14.5px;padding:10px 14px 7px;min-height:40px;margin:0 0 8px}.lb:hover{background:var(--line)}.lic{white-space:pre-wrap;overflow-wrap:anywhere;font:500 12.5px/1.45 ui-monospace,Menlo,Consolas,monospace;color:#c9cbc6;background:#171a1b;border-radius:5px;padding:13px 14px;margin:2px 0 14px;-webkit-user-select:text;user-select:text}
 @media(max-width:640px){#gantry{left:16px;padding-bottom:78px}#title{background:none}#title .by{bottom:26px;right:auto;left:18px;font-size:13px}.sr:not(.ck):not(.g){grid-template-columns:104px 1fr 50px}#setBox{padding:16px 16px 20px}}
 .sign{--s:clamp(96px,min(21vh,42vw),200px);margin:0 0 2px;flex:none;width:calc(var(--s)*1.4142);height:calc(var(--s)*1.4142);display:grid;place-items:center;position:relative;font-weight:800;color:#17191a;text-align:center;line-height:.93;font-size:calc(var(--s)*.196)}
 .sign::before{content:"";position:absolute;width:var(--s);height:var(--s);transform:rotate(45deg);background:#f27a1a;border-radius:calc(var(--s)*.07);box-shadow:inset 0 0 0 calc(var(--s)*.022) #f27a1a,inset 0 0 0 calc(var(--s)*.044) #17191a,4px 4px 0 #9a4708}
@@ -186,7 +186,7 @@ body:has(#tray:not([hidden])) #notes,body:has(#tray:not([hidden])) #warn,body:ha
 <h3>Sound</h3>
 <div class="sr"><label for="s_music">Music</label><input id="s_music" type="range" min="0" max="100" step="5"><output id="v_music"></output></div>
 <div class="sr"><label for="s_sfx">Sound effects</label><input id="s_sfx" type="range" min="0" max="100" step="5"><output id="v_sfx"></output></div>
-<label class="sr ck"><span>Music while you play<small>Quieter than on the title screen</small></span><input id="s_ingame" type="checkbox"></label>
+<label class="sr ck"><span>Music while you play<small>Calm music at night</small></span><input id="s_bg" type="checkbox"></label>
 <h3>Picture</h3>
 <div class="sr g"><span>Graphics</span><div id="s_gfx"><button data-v="auto">Auto</button><button data-v="low">Fast</button><button data-v="high">Best</button></div></div>
 <label class="sr ck"><span>Screen shake<small>Earthquakes and explosions</small></span><input id="s_shake" type="checkbox"></label>
@@ -195,10 +195,11 @@ body:has(#tray:not([hidden])) #notes,body:has(#tray:not([hidden])) #warn,body:ha
 <label class="sr ck"><span>24-hour clock</span><input id="s_h24" type="checkbox"></label>
 <h3>Credits</h3>
 <p class="cr">Made by Andres Campos.</p>
-<p class="cr">Title music: <a href="https://pixabay.com/music/rock-fuzz-drifter-655562/" target="_blank" rel="noopener">Fuzz Drifter</a> by <a href="https://pixabay.com/users/coma-media-24399569/" target="_blank" rel="noopener">Coma-Media</a>, from Pixabay.</p>
 <p class="cr">Loudspeaker march: Yankee Doodle, traditional, played with <a href="https://github.com/gleitz/midi-js-soundfonts" target="_blank" rel="noopener">FluidR3 GM</a> sounds (CC BY 3.0). City sounds: <a href="https://github.com/remvze/moodist" target="_blank" rel="noopener">Moodist</a>. Clicks: Kenney. 3D: three.js. Letters: Overpass.</p>
-<h3>Music license</h3>
-<pre id="lic">PIXABAY LICENSE CERTIFICATE
+<h3>Music</h3>
+<p class="cr">Title music: <a href="https://pixabay.com/music/rock-fuzz-drifter-655562/" target="_blank" rel="noopener">Fuzz Drifter</a> by <a href="https://pixabay.com/users/coma-media-24399569/" target="_blank" rel="noopener">Coma-Media</a>, from Pixabay.</p>
+<button class="lb" data-lic="licFuzz" aria-expanded="false" aria-controls="licFuzz">View license</button>
+<pre class="lic" id="licFuzz" hidden>PIXABAY LICENSE CERTIFICATE
 ==============================================
 
 This document confirms the download of an audio file pursuant to the Content License as defined in the Pixabay Terms of Service available at https://pixabay.com/service/terms/
@@ -220,6 +221,42 @@ Audio File ID:
 
 Date of download:
 2026-12-28 06:32:56 UTC
+
+Pixabay, a Canva Germany GmbH brand
+Pappelallee 78/79
+10437 Berlin
+Germany
+
+Pixabay is a user-contributed stock content website. The above-named Licensor is responsible for this audio file. Pixabay monitors uploaded audio files only to a reasonable extent. Pixabay cannot be held responsible for the acts or omissions of its users and does not represent or warrant that any required third-party consents or licenses have been obtained.
+
+For any queries related to this document please contact Pixabay via info@pixabay.com.
+
+
+==== THIS IS NOT A TAX RECEIPT OR INVOICE ====</pre>
+<p class="cr">Night music: <a href="https://pixabay.com/music/ambient-calm-ambient-603158/" target="_blank" rel="noopener">Calm Ambient</a> by <a href="https://pixabay.com/users/velariomusic-54515099/" target="_blank" rel="noopener">VelarioMusic</a>, from Pixabay.</p>
+<button class="lb" data-lic="licCalm" aria-expanded="false" aria-controls="licCalm">View license</button>
+<pre class="lic" id="licCalm" hidden>PIXABAY LICENSE CERTIFICATE
+==============================================
+
+This document confirms the download of an audio file pursuant to the Content License as defined in the Pixabay Terms of Service available at https://pixabay.com/service/terms/
+
+Licensor&#x27;s Username:
+https://pixabay.com/users/velariomusic-54515099/
+
+Licensee:
+AC799
+
+Audio File Title:
+Calm Ambient
+
+Audio File URL:
+https://pixabay.com/music/ambient-calm-ambient-603158/
+
+Audio File ID:
+603158
+
+Date of download:
+2026-12-28 16:37:08 UTC
 
 Pixabay, a Canva Germany GmbH brand
 Pappelallee 78/79
@@ -3312,15 +3349,17 @@ function drawSides() {
 /* ------------------------------------------------------------------ *
  *  Settings (kept apart from the saves) and the title music
  * ------------------------------------------------------------------ */
-const SETK = 'roadwork-settings', SET = { music: .7, sfx: .8, ingame: 0, gfx: 'auto', shake: 1, cam: 1, h24: 0 }; try { Object.assign(SET, JSON.parse(localStorage.getItem(SETK)) || {}); } catch (e) { }
+const SETK = 'roadwork-settings', SET = { music: .7, sfx: .8, bg: 1, gfx: 'auto', shake: 1, cam: 1, h24: 0 }; try { Object.assign(SET, JSON.parse(localStorage.getItem(SETK)) || {}); } catch (e) { }
 const keepSet = () => { try { localStorage.setItem(SETK, JSON.stringify(SET)); } catch (e) { } };
-let tune = null, tuneG = null, tuneOff = 0, tuneBad = 0, lastMusic = SET.music || .7;
-/* the song is its own file, so the game itself doesn't have to wait for it */
+let lastMusic = SET.music || .7, playing = null;
+/* songs are their own files, so the game itself doesn't have to wait for them. A daytime one goes here as `day` */
+const SONGS = { menu: { src: 'music/fuzz-drifter.mp3', v: .75, fade: .45 }, night: { src: 'music/calm-ambient.mp3', v: .6, fade: 1.6 } };
+const songNow = () => { if (menuOn) return 'menu'; if (!SET.bg) return null; const h = S.hour, n = playing === 'night' ? h >= 19.4 || h < 5.9 : h >= 19.6 || h < 5.4; return n ? 'night' : SONGS.day ? 'day' : null; };
 function musicNow() {
-  if (!AC) return; AC.sfx.gain.setTargetAtTime(SET.sfx * SET.sfx * 1.5625, AC.currentTime, .05); const want = tuneBad ? 0 : SET.music * SET.music * .75 * (menuOn ? 1 : SET.ingame ? .4 : 0); clearTimeout(tuneOff);
-  if (document.hidden) { if (tune) tune.pause(); return; }
-  if (want > 0) { if (!tune) { tune = new Audio('music/fuzz-drifter.mp3'); tune.loop = true; tune.preload = 'auto'; tune.onerror = () => { tuneBad = 1; }; tuneG = AC.createGain(); tuneG.gain.value = 0; AC.createMediaElementSource(tune).connect(tuneG).connect(AC.destination); } if (AC.state === 'running' && tune.paused) tune.play().catch(() => { }); tuneG.gain.setTargetAtTime(want, AC.currentTime, .5); }
-  else if (tune) { tuneG.gain.setTargetAtTime(0, AC.currentTime, .45); tuneOff = setTimeout(() => tune.pause(), 2400); }
+  if (!AC) return; AC.sfx.gain.setTargetAtTime(SET.sfx * SET.sfx * 1.5625, AC.currentTime, .05); playing = songNow();
+  for (const k in SONGS) { const q = SONGS[k], want = k === playing && !q.bad ? SET.music * SET.music * q.v : 0; clearTimeout(q.off); if (document.hidden) { if (q.el) q.el.pause(); continue; }
+    if (want > 0) { if (!q.el) { q.el = new Audio(q.src); q.el.loop = true; q.el.preload = 'auto'; q.el.onerror = () => { q.bad = 1; }; q.g = AC.createGain(); q.g.gain.value = 0; AC.createMediaElementSource(q.el).connect(q.g).connect(AC.destination); } if (AC.state === 'running' && q.el.paused) q.el.play().catch(() => { }); q.g.gain.setTargetAtTime(want, AC.currentTime, q.fade); }
+    else if (q.el && !q.el.paused) { q.g.gain.setTargetAtTime(0, AC.currentTime, q.fade); q.off = setTimeout(() => q.el.pause(), q.fade * 5500); } }
 }
 /* browsers stay silent until the first press, so any press will do */
 function wakeTune() { audio(); if (!AC) return; const go = () => { musicNow(); if (AC.state === 'running') for (const n of WAKE) removeEventListener(n, wakeTune, true); }; if (AC.state === 'running') go(); else AC.resume().then(go, () => { }); } const WAKE = ['pointerup', 'touchend', 'click', 'keydown'];
@@ -3331,11 +3370,12 @@ function openSet() { setUI(); $('set').hidden = false; $('setBox').scrollTop = 0
 function closeSet() { if ($('set').hidden) return; $('set').hidden = true; if (setSpd !== null) { setSpeed(setSpd); setSpd = null; } }
 function setUI() {
   for (const k of ['music', 'sfx']) { $('s_' + k).value = Math.round(SET[k] * 100); $('v_' + k).textContent = SET[k] ? Math.round(SET[k] * 100) : 'Off'; } $('s_cam').value = SET.cam; $('v_cam').textContent = SET.cam < .85 ? 'Slow' : SET.cam > 1.25 ? 'Fast' : 'Normal';
-  for (const k of ['ingame', 'shake', 'h24']) $('s_' + k).checked = !!SET[k]; for (const b of $('s_gfx').children) b.setAttribute('aria-pressed', b.dataset.v === SET.gfx);
+  for (const k of ['bg', 'shake', 'h24']) $('s_' + k).checked = !!SET[k]; for (const b of $('s_gfx').children) b.setAttribute('aria-pressed', b.dataset.v === SET.gfx);
   const m = $('gMute'); m.setAttribute('aria-pressed', !SET.music); m.setAttribute('aria-label', SET.music ? 'Turn the music off' : 'Turn the music on'); m.classList.toggle('off', !SET.music);
 }
 function wireSet() {
-  const ch = () => { keepSet(); setUI(); musicNow(); }; for (const k of ['music', 'sfx']) $('s_' + k).oninput = e => { SET[k] = e.target.value / 100; if (k === 'music' && SET.music) lastMusic = SET.music; ch(); }; $('s_sfx').onchange = () => { if (menuOn) menuTick_(); else sound('build'); }; $('s_cam').oninput = e => { SET.cam = +e.target.value; ch(); }; for (const k of ['ingame', 'shake', 'h24']) $('s_' + k).onchange = e => { SET[k] = e.target.checked ? 1 : 0; ch(); };
+  $('setBox').addEventListener('click', e => { const b = e.target.closest('[data-lic]'); if (!b) return; const p = $(b.dataset.lic); p.hidden = !p.hidden; b.setAttribute('aria-expanded', !p.hidden); b.textContent = p.hidden ? 'View license' : 'Hide license'; if (!p.hidden) p.scrollIntoView({ block: 'nearest' }); });
+  const ch = () => { keepSet(); setUI(); musicNow(); }; for (const k of ['music', 'sfx']) $('s_' + k).oninput = e => { SET[k] = e.target.value / 100; if (k === 'music' && SET.music) lastMusic = SET.music; ch(); }; $('s_sfx').onchange = () => { if (menuOn) menuTick_(); else sound('build'); }; $('s_cam').oninput = e => { SET.cam = +e.target.value; ch(); }; for (const k of ['bg', 'shake', 'h24']) $('s_' + k).onchange = e => { SET[k] = e.target.checked ? 1 : 0; ch(); };
   $('s_gfx').onclick = e => { const b = e.target.closest('button'); if (!b) return; SET.gfx = b.dataset.v; ch(); applyGfx(); }; $('gMute').onclick = () => { SET.music = SET.music ? 0 : lastMusic; ch(); }; $('gSet').onclick = $('bSet').onclick = openSet; $('setX').onclick = closeSet; $('set').onclick = e => { if (e.target === $('set')) closeSet(); };
   addEventListener('keydown', e => { if (e.key === 'Escape' && !$('set').hidden) { e.stopImmediatePropagation(); closeSet(); } }, true); document.addEventListener('visibilitychange', musicNow); for (const n of WAKE) addEventListener(n, wakeTune, true); $('title').addEventListener('click', e => { if (e.target.closest('button')) menuTick_(); }); setUI(); if (SET.gfx !== 'auto') applyGfx(); if (navigator.userActivation && navigator.userActivation.hasBeenActive) wakeTune();
 }
@@ -3414,7 +3454,7 @@ async function audio() {
 function hit(k, v = .5, r = 1) { if (!AC || !soundOn || menuOn || !hits[k]) return; const s = AC.createBufferSource(), g = AC.createGain(); s.buffer = hits[k]; s.playbackRate.value = r * (.94 + rnd() * .12); g.gain.value = v; s.connect(g).connect(AC.out); s.start(); }
 function sound(k) { if (k === 'build') { hit('hit' + (rnd() * 3 | 0), .55); } else if (k === 'road') hit('gravel', .5); else if (k === 'doze' || k === 'rubble') hit('rubble', .75); else if (k === 'tick') hit('tick', .35); else if (k === 'no') hit('no', .4); else if (k === 'quake') { hit('rubble', 1, .55); setTimeout(() => hit('rubble', 1, .4), 900); setTimeout(() => hit('rubble', .8, .5), 2600); } else if (k === 'thunder') hit('thunder', .8); else if (k === 'bark') hit('bark', .16); else if (k === 'good' || k === 'alert') hit('set', .35); }
 let tSnd = 0; function soundTick(dt) {
-  if (!AC) return; tSnd += dt; if (tSnd < .12) return; tSnd = 0; const on = soundOn && !menuOn && !document.hidden && speed ? 1 : 0, t = AC.currentTime, up = cam.d * .8, near_ = (x, z, r) => Math.max(0, 1 - (Math.hypot(x - cam.x, z - cam.z) + up) / r); let cr = 0, sn = 0, st = 0, fi = 0, pp = 0; for (const c of cars) { cr += near_(c.x, c.z, 260) * (.3 + c.v / 12); if (c.em && !c.run) sn = Math.max(sn, near_(c.x, c.z, 620)); } for (const v of standing) if (v.st === 2) sn = Math.max(sn, near_(v.x, v.z, 300) * .12); for (const b of bList) { if (b.site && b.site.st === 2) st = Math.max(st, near_(b.x, b.z, 320)); if (b.fire) fi = Math.max(fi, near_(b.x, b.z, 340)); } for (const p of peds) if (!p.hide) pp += near_(p.x, p.z, 130);
+  if (!AC) return; tSnd += dt; if (tSnd < .12) return; tSnd = 0; if (songNow() !== playing) musicNow(); const on = soundOn && !menuOn && !document.hidden && speed ? 1 : 0, t = AC.currentTime, up = cam.d * .8, near_ = (x, z, r) => Math.max(0, 1 - (Math.hypot(x - cam.x, z - cam.z) + up) / r); let cr = 0, sn = 0, st = 0, fi = 0, pp = 0; for (const c of cars) { cr += near_(c.x, c.z, 260) * (.3 + c.v / 12); if (c.em && !c.run) sn = Math.max(sn, near_(c.x, c.z, 620)); } for (const v of standing) if (v.st === 2) sn = Math.max(sn, near_(v.x, v.z, 300) * .12); for (const b of bList) { if (b.site && b.site.st === 2) st = Math.max(st, near_(b.x, b.z, 320)); if (b.fire) fi = Math.max(fi, near_(b.x, b.z, 340)); } for (const p of peds) if (!p.hide) pp += near_(p.x, p.z, 130);
   if (S.war && S.war.alarm > tNow) sn = Math.max(sn, .7); const night = U.uNight.value, wet = clamp(1 - inland(cam.x, cam.z) / 170, 0, 1) * clamp(1.15 - cam.d / 500, 0, 1), calm = clamp(1.1 - cam.d / 520, .12, 1), set = (k, v) => loops[k] && loops[k].gain.setTargetAtTime(on * v, t, .35);
   set('street', Math.min(.5, stats.pop / 4000 * .3 + cr * .012) * clamp(1.2 - cam.d / 900, .2, 1)); set('traffic', Math.min(.55, cr * .035)); set('siren', sn * .5); set('site', st * .5); set('fire', fi * .9); set('crowd', Math.min(.5, pp * .035)); set('birds', (1 - night) * calm * .3 * clamp(1 - cr * .02, .25, 1)); set('crickets', night * calm * .22); set('pa', S.war ? paHeard() : 0); set('gulls', wet * (1 - night) * .28); set('waves', wet * .45); set('rain', W.rain * .5 * clamp(1.15 - cam.d / 1400, .45, 1)); set('wind', Math.max(W.snowing * .3, W.kind === 'storm' ? W.rain * .4 : 0));
 }
@@ -3752,7 +3792,7 @@ function frame(t) {
 }
 async function boot() {
   try { if (document.fonts) await Promise.race([document.fonts.load('800 20px Overpass'), new Promise(r => setTimeout(r, 1500))]); } catch (e) { }
-  setTime(9); shoot(); wireUp(); resize(); town(true); S.hour = 17.1; $('loading').hidden = true; if (window.__test) { window.__g = { lanes, laneKey, inter, mayGo, S, B, cars, people, cam, stats, step, render: () => renderer.render(scene, camera), start, setTool, town, camera, renderer, events, startEvent, select, startRide, tileLayer, tileData, thumbs, scene, setView: v => { view = v; paint(); }, jam, peds, standing, W, quake, startParade, startFair, stretch, parade: () => parade, fairs: () => fairs, chase: () => chase, tubes: () => tubes, news, units: () => units, addUnit, rallyTo, vehiclesTo, wallG, wallH, wallO, startWar, attackBegins, barrage, flare, smokeP, tune: () => tune, tuneG: () => tuneG, sp: () => [sparks.length, muzzles.length, rings.length], bl: () => bList, paHeard, growTown, growTick, milOf, hire, bond, jobTick, recruitsSay, moneyDef, sendWave, envoy, raid, airStrike, convert, townFalls, sendPlane, sendSpies, planes2: () => planes2, posts: () => posts, manPosts, beds, feeds, fixAll, rebuildAll, trek, hqOf, hurtB, newDay, rallyTo, vehiclesTo, garages, hereV, rollOut, recall, redAlert, dropTick, drops2: () => drops2, openCrate, radio, wallUp, medals, townOf,  warUI, linkedTown, roadSafe, startCh, CH: w_CH,  takeShots, printPaper, openPaper, photoMode, snapPhoto, newAsk, ASK, askTick, ruleAt, pics, shots, skies, orderWeather, plow, forecast, moneyOf, rescue, takeAid, advice, tally: () => tally, aidOn, resale, startFire, omens, sparks, rolls, sketches, remove, smog, value, fields, wouldEarn, upOf, treeI: trees, P, lampHeads, pylonsOf, ghost: ghostTick, stops: () => stops, sirens: () => sirens, haloS, haloD, washI, autosave, UN, DEF, MENU, locked, checkUnlocks, drops, thumbs_: thumbs, footprint, cellMin, cellMax, vote, visit, goHome, trains: () => trains, boats: () => boats, shut, railDirs, approval, politics, planTransit, bList: () => bList, borrow, bank, cloudSave, cloudLoad, call, NET, phase, S7: 1, cancel: () => setTool(null), turnNow: () => turn, tray: k => { openTab = k; tray(); }, plan: (t, a, b) => { setTool(t); hover = b; drag = { from: a }; plan(); paint(); return pv; }, commit, refresh, place, sheet, load, save, readSave, idx, setT: h => { S.hour = h; }, menu: v => { menuOn = v; } }; return; }
+  setTime(9); shoot(); wireUp(); resize(); town(true); S.hour = 17.1; $('loading').hidden = true; if (window.__test) { window.__g = { lanes, laneKey, inter, mayGo, S, B, cars, people, cam, stats, step, render: () => renderer.render(scene, camera), start, setTool, town, camera, renderer, events, startEvent, select, startRide, tileLayer, tileData, thumbs, scene, setView: v => { view = v; paint(); }, jam, peds, standing, W, quake, startParade, startFair, stretch, parade: () => parade, fairs: () => fairs, chase: () => chase, tubes: () => tubes, news, units: () => units, addUnit, rallyTo, vehiclesTo, wallG, wallH, wallO, startWar, attackBegins, barrage, flare, smokeP, SONGS, sp: () => [sparks.length, muzzles.length, rings.length], bl: () => bList, paHeard, growTown, growTick, milOf, hire, bond, jobTick, recruitsSay, moneyDef, sendWave, envoy, raid, airStrike, convert, townFalls, sendPlane, sendSpies, planes2: () => planes2, posts: () => posts, manPosts, beds, feeds, fixAll, rebuildAll, trek, hqOf, hurtB, newDay, rallyTo, vehiclesTo, garages, hereV, rollOut, recall, redAlert, dropTick, drops2: () => drops2, openCrate, radio, wallUp, medals, townOf,  warUI, linkedTown, roadSafe, startCh, CH: w_CH,  takeShots, printPaper, openPaper, photoMode, snapPhoto, newAsk, ASK, askTick, ruleAt, pics, shots, skies, orderWeather, plow, forecast, moneyOf, rescue, takeAid, advice, tally: () => tally, aidOn, resale, startFire, omens, sparks, rolls, sketches, remove, smog, value, fields, wouldEarn, upOf, treeI: trees, P, lampHeads, pylonsOf, ghost: ghostTick, stops: () => stops, sirens: () => sirens, haloS, haloD, washI, autosave, UN, DEF, MENU, locked, checkUnlocks, drops, thumbs_: thumbs, footprint, cellMin, cellMax, vote, visit, goHome, trains: () => trains, boats: () => boats, shut, railDirs, approval, politics, planTransit, bList: () => bList, borrow, bank, cloudSave, cloudLoad, call, NET, phase, S7: 1, cancel: () => setTool(null), turnNow: () => turn, tray: k => { openTab = k; tray(); }, plan: (t, a, b) => { setTool(t); hover = b; drag = { from: a }; plan(); paint(); return pv; }, commit, refresh, place, sheet, load, save, readSave, idx, setT: h => { S.hour = h; }, menu: v => { menuOn = v; } }; return; }
   requestAnimationFrame(frame);
 }
 boot().catch(e => { console.error(e); $('loading').textContent = 'This browser could not start the 3D view. Try a current version of Safari, Chrome or Firefox with hardware acceleration on.'; });
