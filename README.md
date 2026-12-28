@@ -13,6 +13,9 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 
 ## What's new
 **12/27/26**
+- Much bigger battles: more squads at once, shelling before and during attacks, craters, burning buildings, gunfire everywhere
+- Night attacks are lit up by flares and explosions
+- The screen shakes when a shell lands close
 - 20 days to get ready instead of 10
 - Watch neighbors and allies build their bases one piece at a time
 - More soldiers: recruiting office, academy, hiring, prisoners who switch sides
