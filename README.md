@@ -13,6 +13,7 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 
 ## What's new
 **12/27/26**
+- Calm music during the day too: Calm Ambient by NastelBom
 - Calm music at night: Calm Ambient by VelarioMusic
 - Song licenses are behind View license buttons in Settings
 - Tear something down before it's finished and you get all of your money back
@@ -82,6 +83,7 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 - 3D: [three.js](https://threejs.org) (MIT)
 - Typeface: Overpass (SIL Open Font License)
 - Title music: [Fuzz Drifter](https://pixabay.com/music/rock-fuzz-drifter-655562/) by Coma-Media, under the Pixabay Content License ([license](music/fuzz-drifter-license.txt))
+- Day music: [Calm Ambient](https://pixabay.com/music/ambient-calm-ambient-295786/) by NastelBom, under the Pixabay Content License ([license](music/calm-ambient-day-license.txt))
 - Night music: [Calm Ambient](https://pixabay.com/music/ambient-calm-ambient-603158/) by VelarioMusic, under the Pixabay Content License ([license](music/calm-ambient-license.txt))
 - Loudspeaker march: Yankee Doodle (traditional), played on sampled instruments from [FluidR3 GM](https://github.com/gleitz/midi-js-soundfonts) (CC BY 3.0)
 - City, traffic and nature recordings: from the [Moodist](https://github.com/remvze/moodist) collection (Pixabay Content License and CC0)

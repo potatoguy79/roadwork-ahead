@@ -186,7 +186,7 @@ body:has(#tray:not([hidden])) #notes,body:has(#tray:not([hidden])) #warn,body:ha
 <h3>Sound</h3>
 <div class="sr"><label for="s_music">Music</label><input id="s_music" type="range" min="0" max="100" step="5"><output id="v_music"></output></div>
 <div class="sr"><label for="s_sfx">Sound effects</label><input id="s_sfx" type="range" min="0" max="100" step="5"><output id="v_sfx"></output></div>
-<label class="sr ck"><span>Music while you play<small>Calm music at night</small></span><input id="s_bg" type="checkbox"></label>
+<label class="sr ck"><span>Music while you play<small>One song for the day, one for the night</small></span><input id="s_bg" type="checkbox"></label>
 <h3>Picture</h3>
 <div class="sr g"><span>Graphics</span><div id="s_gfx"><button data-v="auto">Auto</button><button data-v="low">Fast</button><button data-v="high">Best</button></div></div>
 <label class="sr ck"><span>Screen shake<small>Earthquakes and explosions</small></span><input id="s_shake" type="checkbox"></label>
@@ -221,6 +221,42 @@ Audio File ID:
 
 Date of download:
 2026-12-28 06:32:56 UTC
+
+Pixabay, a Canva Germany GmbH brand
+Pappelallee 78/79
+10437 Berlin
+Germany
+
+Pixabay is a user-contributed stock content website. The above-named Licensor is responsible for this audio file. Pixabay monitors uploaded audio files only to a reasonable extent. Pixabay cannot be held responsible for the acts or omissions of its users and does not represent or warrant that any required third-party consents or licenses have been obtained.
+
+For any queries related to this document please contact Pixabay via info@pixabay.com.
+
+
+==== THIS IS NOT A TAX RECEIPT OR INVOICE ====</pre>
+<p class="cr">Day music: <a href="https://pixabay.com/music/ambient-calm-ambient-295786/" target="_blank" rel="noopener">Calm Ambient</a> by <a href="https://pixabay.com/users/nastelbom-48128234/" target="_blank" rel="noopener">NastelBom</a>, from Pixabay.</p>
+<button class="lb" data-lic="licDay" aria-expanded="false" aria-controls="licDay">View license</button>
+<pre class="lic" id="licDay" hidden>PIXABAY LICENSE CERTIFICATE
+==============================================
+
+This document confirms the download of an audio file pursuant to the Content License as defined in the Pixabay Terms of Service available at https://pixabay.com/service/terms/
+
+Licensor&#x27;s Username:
+https://pixabay.com/users/nastelbom-48128234/
+
+Licensee:
+AC799
+
+Audio File Title:
+Calm Ambient
+
+Audio File URL:
+https://pixabay.com/music/ambient-calm-ambient-295786/
+
+Audio File ID:
+295786
+
+Date of download:
+2026-12-28 16:47:16 UTC
 
 Pixabay, a Canva Germany GmbH brand
 Pappelallee 78/79
@@ -3352,8 +3388,8 @@ function drawSides() {
 const SETK = 'roadwork-settings', SET = { music: .7, sfx: .8, bg: 1, gfx: 'auto', shake: 1, cam: 1, h24: 0 }; try { Object.assign(SET, JSON.parse(localStorage.getItem(SETK)) || {}); } catch (e) { }
 const keepSet = () => { try { localStorage.setItem(SETK, JSON.stringify(SET)); } catch (e) { } };
 let lastMusic = SET.music || .7, playing = null;
-/* songs are their own files, so the game itself doesn't have to wait for them. A daytime one goes here as `day` */
-const SONGS = { menu: { src: 'music/fuzz-drifter.mp3', v: .75, fade: .45 }, night: { src: 'music/calm-ambient.mp3', v: .6, fade: 1.6 } };
+/* songs are their own files, so the game itself doesn't have to wait for them */
+const SONGS = { menu: { src: 'music/fuzz-drifter.mp3', v: .75, fade: .45 }, day: { src: 'music/calm-ambient-day.mp3', v: .6, fade: 1.6 }, night: { src: 'music/calm-ambient.mp3', v: .6, fade: 1.6 } };
 const songNow = () => { if (menuOn) return 'menu'; if (!SET.bg) return null; const h = S.hour, n = playing === 'night' ? h >= 19.4 || h < 5.9 : h >= 19.6 || h < 5.4; return n ? 'night' : SONGS.day ? 'day' : null; };
 function musicNow() {
   if (!AC) return; AC.sfx.gain.setTargetAtTime(SET.sfx * SET.sfx * 1.5625, AC.currentTime, .05); playing = songNow();
