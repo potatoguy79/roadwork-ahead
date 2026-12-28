@@ -13,6 +13,10 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 
 ## What's new
 **12/27/26**
+- War mode orders: send soldiers to a spot, call them back, red alert
+- A map in the corner, supply drops, dogs, a potato cannon and a very large tank named Brenda
+- Enemy generals talk to you on the radio
+- Easy, normal and hard
 - War mode: 100 soldiers, ten days to build a base, then the neighbors attack
 - Five challenges, each with its own save
 - Empty homes fill up again when people are happy
