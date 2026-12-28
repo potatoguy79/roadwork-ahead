@@ -13,6 +13,10 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 
 ## What's new
 **12/27/26**
+- Walk around your own city, take any car and drive it. Works with keyboard, touch and gamepad
+- Potholes, and road crews that fix them for free while everyone else watches
+- Fender benders, double parking, tow trucks and people who can't leave the roundabout
+- Click anyone to see who they are and follow them all day
 - Runs smoother on weak devices like the Rabbit R1, with fewer freezes
 - Music plays in challenges and changes at night in Safari too, and starts by itself where the browser allows it
 - Settings button in the game
@@ -100,4 +104,7 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 - Night music: [Calm Ambient](https://pixabay.com/music/ambient-calm-ambient-603158/) by VelarioMusic, under the Pixabay Content License ([license](music/calm-ambient-license.txt))
 - Loudspeaker march: Yankee Doodle (traditional), played on sampled instruments from [FluidR3 GM](https://github.com/gleitz/midi-js-soundfonts) (CC BY 3.0)
 - City, traffic and nature recordings: from the [Moodist](https://github.com/remvze/moodist) collection (Pixabay Content License and CC0)
-- Clicks: [Kenney](https://kenney.nl) (CC0)
+- Clicks, car doors, footsteps: [Kenney](https://kenney.nl) (CC0)
+- Car engine: [MarlonHJ](https://freesound.org/people/MarlonHJ/sounds/242740/) (CC0)
+- Tires: [Tom Haigh](https://opengameart.org/content/car-tire-squeal-skid-loop) (CC BY 3.0)
+- Horn by han1, crash by sagetyrtle, jackhammer by Bluesy1905, as edited for [OpenSFX](https://github.com/OpenTTD/OpenSFX) (CC BY 3.0). Trimmed and converted
