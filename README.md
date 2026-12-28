@@ -13,6 +13,10 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 
 ## What's new
 **12/27/26**
+- War mode: 100 soldiers, ten days to build a base, then the neighbors attack
+- Five challenges, each with its own save
+- Empty homes fill up again when people are happy
+- Subway and train riders count in the commute
 - A very unreliable morning newspaper
 - People ask for things, and pay you back when you build them
 - Districts with their own names and rules
