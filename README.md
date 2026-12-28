@@ -13,6 +13,10 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 
 ## What's new
 **12/27/26**
+- Runs a lot faster, with far less to draw for almost the same picture
+- Picks a quality level for your device by itself, or choose Fastest, Fast or Best in Settings
+- Fits tiny screens like the Rabbit R1, and TVs
+- Starts faster and works in older browsers
 - Calm music during the day too: Calm Ambient by NastelBom
 - Calm music at night: Calm Ambient by VelarioMusic
 - Song licenses are behind View license buttons in Settings
