@@ -16,6 +16,7 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 - If your city is going under, the county pays your loans and covers your losses for five days. Loans are easier to repay and small towns pay less to run things
 - See what every building earns and costs: click it, look at the build menu, open City, or pick the Money map view
 - Sell buildings for part of what they cost, and free things work even when you are in debt
+- The pause button is now play and pause, and a sign shows while the game is stopped
 - Buttons for turning and finishing a build on touchscreens
 - Trees, street lamps and pylons no longer stand inside buildings or roads
 - The city lights up after dark: warm street lamps, bridge lights, the fair, the pool, runway lights, a sweeping lighthouse
