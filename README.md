@@ -13,6 +13,10 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 
 ## What's new
 **12/27/26**
+- People only ask for police or a school when there really isn't one around
+- Advice checks what each station covers before calling it spare, and points out who is out of reach
+- See who a station would reach before you build it
+- Weak devices keep shadows and rounder trees, and the game goes for the best picture that still runs smoothly
 - Runs a lot faster, with far less to draw for almost the same picture
 - Picks a quality level for your device by itself, or choose Fastest, Fast or Best in Settings
 - Fits tiny screens like the Rabbit R1, and TVs
