@@ -142,6 +142,21 @@ body.war .co,body:not(.war) .wo,.war #dem{display:none}.nb{display:grid;grid-tem
 <div id="paper" role="dialog" aria-modal="true" aria-label="Newspaper" hidden><div id="sheetP"><div id="paperIn"></div><button id="paperX">Close the paper</button></div></div>
 <div id="modes" role="dialog" aria-modal="true" hidden><div><div id="mdIn"></div><button id="mdX">Back</button></div></div>
 <div id="ask" role="dialog" aria-modal="true" aria-labelledby="askT" hidden><div><h2 id="askT"></h2><p id="askP"></p><div id="askB"></div></div></div>
+<style>
+@media(min-width:641px) and (max-width:980px) and (min-height:501px){#hint{max-width:calc(100vw - 300px)}}
+@media(max-width:640px){#panel:not([hidden])~#camc{display:none}body:has(#tray:not([hidden])) #panel{bottom:256px;max-height:calc(100vh - 330px)}#figs>div>span{display:none}#banner{top:40vh}body:has(#hint:not([hidden])) #notes,body:has(#hint:not([hidden])) #warn{display:none}}
+@media(max-height:500px){
+#dock{grid-template-columns:auto 1fr auto;height:48px;padding:0 8px;gap:8px}#tabs{order:0;justify-content:flex-start;height:100%}#tabs button{font-size:14px;padding:3px 8px 0}#left,#right{padding:0}#right{position:static;gap:4px}#right select{max-width:84px}#right button{padding:3px 9px 0}#speed button{min-width:34px}#dem{display:none}
+#tray{left:0;right:0;transform:none;bottom:51px;border-radius:0;padding:5px 6px 4px}.item{width:104px;font-size:13px}.item>:is(img,canvas,.none){height:46px!important;margin-bottom:4px}.item strong{font-size:13px}.item span{font-size:12px}#title h1{transform:scale(.72);transform-origin:0 100%;margin-top:-20px}#title{gap:9px;padding:14px 22px}#title p{font-size:15px}#title .go button{min-height:42px;padding-top:9px;padding-bottom:6px;font-size:16px}
+#hint{left:8px;transform:none;text-align:left;bottom:154px;max-width:52vw;font-size:13px;line-height:1.25;padding:7px 10px}#hint .hb{justify-content:flex-start;margin-top:4px}
+#figs{right:8px;top:8px;gap:14px;padding:7px 10px 5px}#figs b,#figs b span{font-size:18px!important}#figs>div>span{font-size:11px}
+#top{left:8px;top:8px;gap:5px;max-width:42vw}#sName{font-size:15px;padding:6px 10px 3px}#top .chip,#goal,#warn div,.note{font-size:12.5px}#notes>:nth-child(n+3){display:none}
+body:has(#tray:not([hidden])) #notes,body:has(#tray:not([hidden])) #warn,body:has(#tray:not([hidden])) #goal,body:has(#hint:not([hidden])) #asks{display:none}
+#camc,#tray:not([hidden])~#camc{bottom:58px;right:8px}#tray:not([hidden])~#camc,#panel:not([hidden])~#camc{display:none}
+#mini{right:140px;bottom:58px;width:104px;height:104px}#saved{bottom:58px}#sheet{bottom:52px;right:8px;max-height:calc(100vh - 60px)}#panel{top:8px;bottom:auto;left:auto;right:8px;width:264px;max-height:calc(100vh - 66px)}body:has(#tray:not([hidden])) #panel{max-height:calc(100vh - 170px)}#ride{bottom:58px}#guest{bottom:58px}#paused{top:62px}
+#banner{top:14vh;padding:8px 20px 5px}#banner b{font-size:24px}#banner span{font-size:14px}
+}
+</style>
 <div id="loading">Surveying the land</div>
 <script>
 /* if the game can't start, say so instead of loading forever */

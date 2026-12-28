@@ -13,6 +13,7 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 
 ## What's new
 **12/27/26**
+- Fixed the layout on phones held sideways, and tidied it up on tablets
 - Send soldiers or vehicles to an enemy base and they attack it until it gives up
 - Guards you post go after enemies that come near
 - Enemy soldiers and vehicles are red with a red arrow over them, yours have a green dot
