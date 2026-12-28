@@ -13,6 +13,8 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 
 ## What's new
 **12/27/26**
+- Send soldiers or vehicles to an enemy base and they attack it until it gives up
+- Guards you post go after enemies that come near
 - Enemy soldiers and vehicles are red with a red arrow over them, yours have a green dot
 - The game now tells you when tanks are coming and what stops them
 - Much bigger battles: more squads at once, shelling before and during attacks, craters, burning buildings, gunfire everywhere
