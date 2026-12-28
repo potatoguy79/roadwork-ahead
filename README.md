@@ -13,6 +13,7 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 
 ## What's new
 **12/27/26**
+- Anything you place shows a yellow outline and a see-through model until the crew builds it
 - If your city is going under, the county pays your loans and covers your losses for five days. Loans are easier to repay and small towns pay less to run things
 - See what every building earns and costs: click it, look at the build menu, open City, or pick the Money map view
 - Sell buildings for part of what they cost, and free things work even when you are in debt
