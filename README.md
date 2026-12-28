@@ -13,6 +13,7 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 
 ## What's new
 **12/27/26**
+- Tear something down before it's finished and you get all of your money back
 - New title screen built out of road signs, with the city going from sunset into night behind it
 - Title music: Fuzz Drifter by Coma-Media
 - Settings: music and sound volume, graphics, screen shake, camera speed, 24-hour clock
