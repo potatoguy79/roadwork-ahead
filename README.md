@@ -13,6 +13,9 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 
 ## What's new
 **12/27/26**
+- New title screen built out of road signs, with the city going from sunset into night behind it
+- Title music: Fuzz Drifter by Coma-Media
+- Settings: music and sound volume, graphics, screen shake, camera speed, 24-hour clock
 - Fixed the layout on phones held sideways, and tidied it up on tablets
 - Send soldiers or vehicles to an enemy base and they attack it until it gives up
 - Guards you post go after enemies that come near
@@ -75,6 +78,7 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 ## Credits
 - 3D: [three.js](https://threejs.org) (MIT)
 - Typeface: Overpass (SIL Open Font License)
+- Title music: [Fuzz Drifter](https://pixabay.com/music/rock-fuzz-drifter-655562/) by Coma-Media, under the Pixabay Content License ([license](music/license.txt))
 - Loudspeaker march: Yankee Doodle (traditional), played on sampled instruments from [FluidR3 GM](https://github.com/gleitz/midi-js-soundfonts) (CC BY 3.0)
 - City, traffic and nature recordings: from the [Moodist](https://github.com/remvze/moodist) collection (Pixabay Content License and CC0)
 - Clicks: [Kenney](https://kenney.nl) (CC0)
