@@ -12,6 +12,14 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 - R turns a building, X demolishes, space pauses, Cmd/Ctrl Z undoes
 
 ## What's new
+**1.5.0**
+- Your phone (P while walking or driving) has errands: pizza runs, hospital rides, late kids, a wedding cake, ribbon cuttings and street tests
+- Keep up to three cars, paint them, and they wait at city hall
+- A round map with a blue line to where you are going
+- Paying a loan early saves money
+- Speed bumps are two smaller ones, one in each lane
+- The game no longer pauses music you are playing in another app
+
 **1.4.3**
 - In a car, Q and E are the blinkers and R gets you out
 
