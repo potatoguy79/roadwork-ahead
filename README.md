@@ -12,6 +12,14 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 - R turns a building, X demolishes, space pauses, Cmd/Ctrl Z undoes
 
 ## What's new
+**1.3.0**
+- Street lamps and headlights light up you, cars, trees and walls
+- Cars turn like real cars now instead of sliding sideways
+- Nobody drives or walks through road workers
+- New taxi company, fire helicopter, hangar and quake lab
+- Better speed bumps, and you feel them
+- Signal lights don't flicker when they are off
+
 **1.2.0**
 - People redone: faces, haircuts, outfits, builds, bending knees and elbows
 - Real tire smoke, dust and spray
