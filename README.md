@@ -12,6 +12,13 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 - R turns a building, X demolishes, space pauses, Cmd/Ctrl Z undoes
 
 ## What's new
+**1.2.0**
+- People redone: faces, haircuts, outfits, builds, bending knees and elbows
+- Real tire smoke, dust and spray
+- Turn signals on every car. Yours are Q and R, or the arrow buttons on a phone
+- You wear a top hat now, because you are the mayor
+- T puts your car back on the road
+
 **1.1.1**
 - Parked cars turn their lights off
 
