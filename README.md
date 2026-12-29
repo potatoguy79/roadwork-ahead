@@ -13,6 +13,9 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 
 ## What's new
 **12/27/26**
+- Dumb disasters: a giant potato on the loose, geese, sinkholes and 4,000 rubber ducks
+- Watch it grow: see your city go up from empty land and save it as a video
+- War mode: sneak out at night, and run the towns that gave up. Be nice or they rise up again
 - Walk around your own city, take any car and drive it. Works with keyboard, touch and gamepad
 - Potholes, and road crews that fix them for free while everyone else watches
 - Fender benders, double parking, tow trucks and people who can't leave the roundabout
