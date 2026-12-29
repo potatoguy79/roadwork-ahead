@@ -12,6 +12,12 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 - R turns a building, X demolishes, space pauses, Cmd/Ctrl Z undoes
 
 ## What's new
+**1.4.0**
+- The popped potato lands flat in the street, traffic stops for it and a crew folds it up
+- 20 buildings redone, like the recycling plant, builders' yard, parking garage, fuel station, water tower and nuclear plant
+- New icons for the silly events, and every building icon is up to date
+- The building panel no longer covers the camera buttons
+
 **1.3.0**
 - Street lamps and headlights light up you, cars, trees and walls
 - Cars turn like real cars now instead of sliding sideways
