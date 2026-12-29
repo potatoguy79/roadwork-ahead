@@ -12,6 +12,12 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 - R turns a building, X demolishes, space pauses, Cmd/Ctrl Z undoes
 
 ## What's new
+**1.5.1**
+- Fixed coloured specks around some lights at night in Safari
+- Light from buildings, piers and parks falls on walls, people and boats properly, and every lamp has a post or bracket
+- People no longer walk backwards
+- Turn signals click like a real car
+
 **1.5.0**
 - Your phone (P while walking or driving) has errands: pizza runs, hospital rides, late kids, a wedding cake, ribbon cuttings and street tests
 - Keep up to three cars, paint them, and they wait at city hall
@@ -152,7 +158,7 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 - Night music: [Calm Ambient](https://pixabay.com/music/ambient-calm-ambient-603158/) by VelarioMusic, under the Pixabay Content License ([license](music/calm-ambient-license.txt))
 - Loudspeaker march: Yankee Doodle (traditional), played on sampled instruments from [FluidR3 GM](https://github.com/gleitz/midi-js-soundfonts) (CC BY 3.0)
 - City, traffic and nature recordings: from the [Moodist](https://github.com/remvze/moodist) collection (Pixabay Content License and CC0)
-- Clicks, car doors, footsteps: [Kenney](https://kenney.nl) (CC0)
+- Clicks, turn signals, car doors, footsteps: [Kenney](https://kenney.nl) (CC0)
 - Car engine: [MarlonHJ](https://freesound.org/people/MarlonHJ/sounds/242740/) (CC0)
 - Tires: [Tom Haigh](https://opengameart.org/content/car-tire-squeal-skid-loop) (CC BY 3.0)
 - Horn by han1, crash by sagetyrtle, jackhammer by Bluesy1905, as edited for [OpenSFX](https://github.com/OpenTTD/OpenSFX) (CC BY 3.0). Trimmed and converted
