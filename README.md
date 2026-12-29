@@ -12,6 +12,9 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 - R turns a building, X demolishes, space pauses, Cmd/Ctrl Z undoes
 
 ## What's new
+**1.4.2**
+- Speed humps are yellow and black
+
 **1.4.1**
 - Pay extra on a loan or pay it all off early, under City, Bank
 - Speed humps are part of the street now, so they no longer sink on hills
