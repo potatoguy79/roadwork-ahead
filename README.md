@@ -12,6 +12,10 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 - R turns a building, X demolishes, space pauses, Cmd/Ctrl Z undoes
 
 ## What's new
+**1.4.1**
+- Pay extra on a loan or pay it all off early, under City, Bank
+- Speed humps are part of the street now, so they no longer sink on hills
+
 **1.4.0**
 - The popped potato lands flat in the street, traffic stops for it and a crew folds it up
 - 20 buildings redone, like the recycling plant, builders' yard, parking garage, fuel station, water tower and nuclear plant
