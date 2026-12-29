@@ -12,6 +12,9 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 - R turns a building, X demolishes, space pauses, Cmd/Ctrl Z undoes
 
 ## What's new
+**1.4.3**
+- In a car, Q and E are the blinkers and R gets you out
+
 **1.4.2**
 - Speed humps are yellow and black
 
@@ -36,7 +39,7 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 **1.2.0**
 - People redone: faces, haircuts, outfits, builds, bending knees and elbows
 - Real tire smoke, dust and spray
-- Turn signals on every car. Yours are Q and R, or the arrow buttons on a phone
+- Turn signals on every car. Yours are Q and E, or the arrow buttons on a phone
 - You wear a top hat now, because you are the mayor
 - T puts your car back on the road
 
