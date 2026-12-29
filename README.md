@@ -12,6 +12,9 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 - R turns a building, X demolishes, space pauses, Cmd/Ctrl Z undoes
 
 ## What's new
+**1.1.1**
+- Parked cars turn their lights off
+
 **1.1.0**
 - Version number on the title sign
 
