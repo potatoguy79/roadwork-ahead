@@ -12,6 +12,9 @@ Lay streets, zone homes and shops, hook up power and water, and keep the fires o
 - R turns a building, X demolishes, space pauses, Cmd/Ctrl Z undoes
 
 ## What's new
+**1.1.0**
+- Version number on the title sign
+
 **12/27/26**
 - Dumb disasters: a giant potato on the loose, geese, sinkholes and 4,000 rubber ducks
 - Watch it grow: see your city go up from empty land and save it as a video
